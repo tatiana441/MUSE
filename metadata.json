@@ -1,0 +1,7 @@
+{
+  "name": "MUSE - Creador de Guiones e Inspiración",
+  "description": "Plataforma de inspiración y generación de guiones virales optimizados para creadores de contenido (TikTok, Reels, Shorts).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
